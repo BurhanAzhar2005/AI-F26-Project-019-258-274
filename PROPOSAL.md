@@ -42,37 +42,20 @@ flowchart TD
     J --> K([End])
 ```
 
-## Tools and Libraries
-
-| Need              | What we will use                        |
-| ----------------- | --------------------------------------- |
-| [Getting data]    | [e.g. requests, BeautifulSoup]          |
-| [Processing]      | [e.g. Pandas, NumPy]                    |
-| [Decision making] | [e.g. rules, a local model, OpenRouter] |
-| [Output]          | [e.g. terminal, a file, Pygame window]  |
-
-**How to run it:** [The exact commands someone would type after cloning, for example `pip install -r requirements.txt` then `python main.py`.]
-
-## Constraints Check
-
-- [ ] Runs from a Python script on a local computer
-- [ ] Does not use n8n, Zapier, GitHub Actions or a hosting service
-- [ ] Setup steps will be in the README and `requirements.txt` is included
-- [ ] No API keys are committed (`.env` is in `.gitignore`, `.env.example` is included)
-- [ ] Can be shown working in about five minutes
+## Tools / Tech Stack
+- **Language:** Plain Python 3 scripts run locally on the user's machine.
+- **Libraries:** `requests` (for API calls), `pandas` / `json` (for managing user profiles, exercise catalogs, and workout schedules), and `python-dotenv` (to load API keys from a local `.env` file).
+- **AI / External API:** OpenRouter API (or a local LLM endpoint) paired with deterministic Python split/rep/set rules.
+- **Collaboration & Docs:** Git, GitHub, Markdown (`PROPOSAL.md`), and Mermaid for the agent flowchart.
 
 ## Plan
+1. **Setup & Secrets Hygiene:** Create `requirements.txt`, `.env.example`, and `.gitignore` (ensuring `.env` is ignored so no API keys or private details are ever committed).
+2. **Perceive & Local Data:** Build input prompts/validation for age, height, weight, experience level, available days/week, equipment, and goal (muscle hypertrophy vs. strength training), plus a local exercise/split dataset.
+3. **Decide & Act:** Implement deterministic split/rep/set logic + LLM exercise selection and progression rules, outputting a structured split and saving it to a local file (e.g., `workout_plan.md`).
+4. **Testing:** Document run commands and test on a fresh clone.
 
-| Milestone | Goal                                              | Owner    |
-| --------- | ------------------------------------------------- | -------- |
-| 1         | [Smallest version that runs end to end]           | [Name]   |
-| 2         | [Main feature]                                    | [Name]   |
-| 3         | [Second feature or polish]                        | [Name]   |
-| 4         | [README, testing on a fresh clone, demo practice] | Everyone |
-
-## Risks
-
-| What could go wrong                     | What we will do about it                      |
-| --------------------------------------- | --------------------------------------------- |
-| [e.g. the website changes or blocks us] | [e.g. save sample pages locally to demo from] |
-| [e.g. we run out of time]               | [e.g. we will cut feature X first]            |
+## Risks & Mitigations
+- **API Key Leakage or Missing Key:** Keep keys strictly in `.env`, add `.env` to `.gitignore`, commit `.env.example`, and fail with a clear setup message if a key is missing.
+- **Unsafe or Inconsistent Workout Suggestions:** Enforce split structure, sets, and rep ranges with deterministic Python rules first, and include a note to adjust weights safely and consult a qualified coach or physician for injuries or medical conditions.
+- **Invalid Inputs or API/Network Errors:** Validate user inputs before making API calls and handle API rate limits, timeouts, or errors gracefully.
+-
