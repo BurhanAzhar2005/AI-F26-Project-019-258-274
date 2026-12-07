@@ -6,15 +6,15 @@ Gym Workout Split Agent
 
 | Name        | Roll Number        | GitHub                        |
 | ----------- | ------------------ | ----------------------------- |
-| Abdullah Khalil | 24014119-019| [ |https://github.com/abdi05k-netizen ]
-BURHAN Azhar       24014119-258     https://github.com/BurhanAzhar2005
-Aakash Waseem      24014119-274     https://github.com/aakashjutt746-commits
+|Abdullah Khalil| |24014119-019|   |[https://github.com/abdi05k-netizen]|
+|BURHAN Azhar|    |24014119-258|   |[https://github.com/BurhanAzhar2005]
+|Aakash Waseem|   |24014119-274|   |[https://github.com/aakashjutt746-commits]
 
 ## Idea
 
 **One sentence:** [make gym workout splits]
 
-**Who uses it and why:** [person who wants to focus on worout.when they dont know splits]
+**Who uses it and why:** [person who wants to focus on workout.when they dont know splits, and basics]
 
 ## Agent Design
 
