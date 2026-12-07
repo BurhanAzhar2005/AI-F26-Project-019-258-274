@@ -3,13 +3,11 @@
 Gym Workout Split Agent 
 
 ## Team
-
-| Name        | Roll Number        | GitHub                        |
-| ----------- | ------------------ | ----------------------------- |
-|Abdullah Khalil| |24014119-019|   |[https://github.com/abdi05k-netizen]|
-|BURHAN Azhar|    |24014119-258|   |[https://github.com/BurhanAzhar2005]
-|Aakash Waseem|   |24014119-274|   |[https://github.com/aakashjutt746-commits]
-
+| Name | Roll Number | GitHub |
+| :--- | :--- | :--- |
+| Abdullah Khalil | 24014119-019 | https://github.com/abdi05k-netizen |
+| Burhan Azhar | 24014119-258 | https://github.com/BurhanAzhar2005 |
+| Aakash Waseem | 24014119-274 | https://github.com/aakashjutt746-commits |
 ## Idea
 
 **One sentence:** [make gym workout splits]
@@ -58,4 +56,3 @@ flowchart TD
 - **API Key Leakage or Missing Key:** Keep keys strictly in `.env`, add `.env` to `.gitignore`, commit `.env.example`, and fail with a clear setup message if a key is missing.
 - **Unsafe or Inconsistent Workout Suggestions:** Enforce split structure, sets, and rep ranges with deterministic Python rules first, and include a note to adjust weights safely and consult a qualified coach or physician for injuries or medical conditions.
 - **Invalid Inputs or API/Network Errors:** Validate user inputs before making API calls and handle API rate limits, timeouts, or errors gracefully.
--
