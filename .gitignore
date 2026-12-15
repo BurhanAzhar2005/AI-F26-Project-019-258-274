@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+gym_agent/workout_plan.md
+gym_agent/history.json
