@@ -10,7 +10,7 @@ Gym Workout Split Agent
 | Aakash Waseem | 24014119-274 | https://github.com/aakashjutt746-commits |
 ## Idea
 
-**One sentence:** [make gym workout splits]
+**One sentence:** Generates personalized weekly gym workout splits based on user metrics, available equipment, and training goals.
 
 **Who uses it and why:** [person who wants to focus on workout.when they dont know splits, and basics]
 
