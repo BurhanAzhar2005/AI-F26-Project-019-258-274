@@ -1,0 +1,144 @@
+{
+  "exercises": [
+    {
+      "name": "Barbell Bench Press",
+      "muscle": "chest",
+      "secondary": ["triceps", "front_delts"],
+      "type": "compound",
+      "equipment": ["full_gym"]
+    },
+    {
+      "name": "Incline Dumbbell Press",
+      "muscle": "chest",
+      "secondary": ["front_delts", "triceps"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Dumbbell Chest Fly",
+      "muscle": "chest",
+      "secondary": [],
+      "type": "isolation",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Push-Ups",
+      "muscle": "chest",
+      "secondary": ["triceps", "front_delts"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells", "bodyweight"]
+    },
+    {
+      "name": "Barbell Bent-Over Row",
+      "muscle": "back",
+      "secondary": ["biceps", "rear_delts"],
+      "type": "compound",
+      "equipment": ["full_gym"]
+    },
+    {
+      "name": "Lat Pulldown",
+      "muscle": "back",
+      "secondary": ["biceps"],
+      "type": "compound",
+      "equipment": ["full_gym"]
+    },
+    {
+      "name": "One-Arm Dumbbell Row",
+      "muscle": "back",
+      "secondary": ["biceps", "rear_delts"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Pull-Ups / Inverted Rows",
+      "muscle": "back",
+      "secondary": ["biceps"],
+      "type": "compound",
+      "equipment": ["full_gym", "bodyweight"]
+    },
+    {
+      "name": "Overhead Barbell Press",
+      "muscle": "shoulders",
+      "secondary": ["triceps"],
+      "type": "compound",
+      "equipment": ["full_gym"]
+    },
+    {
+      "name": "Dumbbell Shoulder Press",
+      "muscle": "shoulders",
+      "secondary": ["triceps"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Dumbbell Lateral Raise",
+      "muscle": "shoulders",
+      "secondary": [],
+      "type": "isolation",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Pike Push-Ups",
+      "muscle": "shoulders",
+      "secondary": ["triceps"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells", "bodyweight"]
+    },
+    {
+      "name": "Barbell Back Squat",
+      "muscle": "legs",
+      "secondary": ["glutes", "core"],
+      "type": "compound",
+      "equipment": ["full_gym"]
+    },
+    {
+      "name": "Romanian Deadlift",
+      "muscle": "legs",
+      "secondary": ["glutes", "lower_back"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Dumbbell Goblet Squat",
+      "muscle": "legs",
+      "secondary": ["glutes", "core"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Walking Lunges",
+      "muscle": "legs",
+      "secondary": ["glutes"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells", "bodyweight"]
+    },
+    {
+      "name": "Bodyweight Squats",
+      "muscle": "legs",
+      "secondary": ["glutes"],
+      "type": "compound",
+      "equipment": ["full_gym", "dumbbells", "bodyweight"]
+    },
+    {
+      "name": "Barbell or Dumbbell Bicep Curl",
+      "muscle": "biceps",
+      "secondary": [],
+      "type": "isolation",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Tricep Rope Pushdown / Overhead Extension",
+      "muscle": "triceps",
+      "secondary": [],
+      "type": "isolation",
+      "equipment": ["full_gym", "dumbbells"]
+    },
+    {
+      "name": "Plank / Hanging Leg Raise",
+      "muscle": "core",
+      "secondary": [],
+      "type": "isolation",
+      "equipment": ["full_gym", "dumbbells", "bodyweight"]
+    }
+  ]
+}
